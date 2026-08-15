@@ -1,0 +1,22 @@
+[package]
+name = "tencent-cos-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight async Rust client for Tencent Cloud COS (Cloud Object Storage)"
+license = "MIT"
+readme = "README.md"
+keywords = ["tencent", "cos", "object-storage", "cloud", "s3"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+tokio = { version = "1", features = ["rt", "macros"] }
+hmac = "0.12"
+sha1 = "0.10"
+hex = "0.4"
+thiserror = "2"
+md-5 = "0.10"
+base64 = "0.22"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
