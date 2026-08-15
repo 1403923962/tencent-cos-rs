@@ -5,6 +5,7 @@ edition = "2021"
 description = "A lightweight async Rust client for Tencent Cloud COS (Cloud Object Storage)"
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/1403923962/tencent-cos-rs"
 keywords = ["tencent", "cos", "object-storage", "cloud", "s3"]
 categories = ["api-bindings", "web-programming::http-client"]
 
